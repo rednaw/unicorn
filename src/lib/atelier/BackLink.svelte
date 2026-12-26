@@ -9,7 +9,7 @@
 		<span aria-hidden="true">←</span>
 	</button>
 {:else}
-	<a class="back" href={resolve('/')} aria-label="Terug">
+	<a class="back" href={resolve('/(site)')} aria-label="Terug">
 		<span aria-hidden="true">←</span>
 	</a>
 {/if}

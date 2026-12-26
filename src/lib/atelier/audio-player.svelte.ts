@@ -1,5 +1,5 @@
-import { pickAudioSrc, vinylSrc } from '$lib/audio-format';
-import { audioDrawings, audioIndexForDrawing } from '$lib/content';
+import { pickAudioSrc, vinylSrc } from '#lib/audio-format.ts';
+import { audioDrawings, audioIndexForDrawing } from '#lib/content.ts';
 import { ATELIER_AUDIO } from './constants';
 
 /**

@@ -1,4 +1,4 @@
-import { DEFAULT_DRAWING_WIDTH, DRAWING_SLOT_PADDING_X, type Drawing } from '$lib/content';
+import { DEFAULT_DRAWING_WIDTH, DRAWING_SLOT_PADDING_X, type Drawing } from '#lib/content.ts';
 
 /** Mat chrome — keep in sync with `DrawingPiece.svelte`. */
 export const PIECE_MAT = { top: 14, side: 14, bottom: 14, plaque: 48 } as const;

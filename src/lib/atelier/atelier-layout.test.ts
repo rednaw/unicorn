@@ -5,7 +5,7 @@ import {
 	layoutPos,
 	resolveLayoutMode
 } from './atelier-layout';
-import { drawings } from '$lib/content';
+import { drawings } from '#lib/content.ts';
 
 describe('resolveLayoutMode', () => {
 	it('uses portrait on narrow tall viewports', () => {

@@ -2,8 +2,8 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { ATELIER_ANIM, ATELIER_ZOOM } from './constants';
 import { drawingListenPoint } from './drawing-geometry';
 import { createAtelierView } from './view.svelte';
-import { installRafViaTimers, flushRaf } from '$test/raf';
-import { mockDrawing } from '$test/fixtures';
+import { installRafViaTimers, flushRaf } from '#test/raf.ts';
+import { mockDrawing } from '#test/fixtures.ts';
 import type { ViewportMetrics } from './viewport-metrics';
 
 const landscape: ViewportMetrics = { width: 1200, height: 800, left: 0, top: 0 };

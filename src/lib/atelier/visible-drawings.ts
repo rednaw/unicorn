@@ -1,8 +1,8 @@
-import type { Drawing } from '$lib/content';
-import { layoutPos, type AtelierLayoutMode } from '$lib/atelier/atelier-layout';
-import { ATELIER_PREFETCH } from '$lib/atelier/constants';
-import { rotatedPieceBounds } from '$lib/atelier/drawing-geometry';
-import type { ViewTransform, ViewportRect } from '$lib/atelier/view-math';
+import type { Drawing } from '#lib/content.ts';
+import { layoutPos, type AtelierLayoutMode } from '#lib/atelier/atelier-layout.ts';
+import { ATELIER_PREFETCH } from '#lib/atelier/constants.ts';
+import { rotatedPieceBounds } from '#lib/atelier/drawing-geometry.ts';
+import type { ViewTransform, ViewportRect } from '#lib/atelier/view-math.ts';
 
 export type VisibleDrawing = {
 	drawing: Drawing;

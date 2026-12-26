@@ -1,11 +1,11 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { mount, tick, unmount } from 'svelte';
 import { ATELIER_ANIM, ATELIER_AUDIO, ATELIER_PREFETCH } from './constants';
-import SessionHarness from '$test/atelier/session.harness.svelte';
+import SessionHarness from '#test/atelier/session.harness.svelte';
 import type { AtelierSession } from './atelier-session.svelte';
-import { mockDrawing, mockTrack } from '$test/fixtures';
-import type { Drawing } from '$lib/content';
-import { installRafViaTimers, flushRaf } from '$test/raf';
+import { mockDrawing, mockTrack } from '#test/fixtures.ts';
+import type { Drawing } from '#lib/content.ts';
+import { installRafViaTimers, flushRaf } from '#test/raf.ts';
 
 const audioMocks = vi.hoisted(() => {
 	let onEnded: (() => void) | undefined;
@@ -44,7 +44,7 @@ vi.mock('./audio-player.svelte', () => ({
 	setOnEnded: audioMocks.setOnEnded
 }));
 
-vi.mock('$lib/drawing/prefetch.svelte', () => ({
+vi.mock('#lib/drawing/prefetch.svelte.ts', () => ({
 	requestDrawing: prefetchMocks.requestDrawing,
 	prefetchVisibleInView: prefetchMocks.prefetchVisibleInView
 }));

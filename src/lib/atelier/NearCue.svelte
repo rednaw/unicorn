@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { drawings } from '$lib/content';
+	import { drawings } from '#lib/content.ts';
 
 	let {
 		drawingId,

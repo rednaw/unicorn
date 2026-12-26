@@ -1,6 +1,6 @@
 <script lang="ts">
-	import type { Drawing } from '$lib/content';
-	import { fullReadyIds } from '$lib/drawing/prefetch.svelte';
+	import type { Drawing } from '#lib/content.ts';
+	import { fullReadyIds } from '#lib/drawing/prefetch.svelte.ts';
 
 	let {
 		drawing,
