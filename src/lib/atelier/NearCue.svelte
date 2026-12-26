@@ -18,9 +18,7 @@
 </script>
 
 <div
-	class="nearcue"
-	class:nearcue--hidden={!show}
-	class:nearcue--ended={ended && show}
+	class={['nearcue', !show && 'nearcue--hidden', ended && show && 'nearcue--ended']}
 	role={show ? 'status' : undefined}
 	aria-hidden={!show}
 	aria-label={show && track ? `${track.composer}: ${track.title}` : undefined}

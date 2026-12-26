@@ -19,12 +19,8 @@
 	const isHall = $derived(page.route.id === '/(site)');
 </script>
 
-<div
-	class="site"
-	class:site--immersive={isAtelier}
-	class:site--hall={isHall}
->
-	<main class="site__main" class:site__main--immersive={isAtelier}>
+<div class={['site', isAtelier && 'site--immersive', isHall && 'site--hall']}>
+	<main class={['site__main', isAtelier && 'site__main--immersive']}>
 		{@render children()}
 	</main>
 </div>

@@ -21,8 +21,7 @@
 	style:aspect-ratio="{drawing.srcWidth} / {drawing.srcHeight}"
 >
 	<img
-		class="atelier-drawing-img atelier-drawing-img--thumb"
-		class:atelier-drawing-img--hidden={showFull}
+		class={['atelier-drawing-img atelier-drawing-img--thumb', showFull && 'atelier-drawing-img--hidden']}
 		src={drawing.thumb}
 		width={drawing.srcWidth}
 		height={drawing.srcHeight}

@@ -26,7 +26,7 @@
 <!-- svelte-ignore a11y_no_static_element_interactions -->
 <!-- svelte-ignore a11y_no_noninteractive_tabindex -->
 <div
-	class="atelier__viewport"
+	class={['atelier__viewport', view.dragging && 'atelier__viewport--dragging']}
 	bind:this={viewport}
 	tabindex="0"
 	aria-label="Atelier — pijltjestoetsen of WASD verschuiven, + en − zoomen, Escape terug"
@@ -34,7 +34,6 @@
 	onpointermove={gestures.onPointerMove}
 	onpointerup={gestures.onPointerUp}
 	onpointercancel={gestures.onPointerUp}
-	class:atelier__viewport--dragging={view.dragging}
 >
 	<div
 		class="atelier__inner"

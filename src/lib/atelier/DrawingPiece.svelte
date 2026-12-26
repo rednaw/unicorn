@@ -23,8 +23,7 @@
 
 <button
 	type="button"
-	class="piece piece--drawing"
-	class:piece--has-audio={!!drawing.track}
+	class={['piece piece--drawing', !!drawing.track && 'piece--has-audio']}
 	data-drawing-id={drawing.id}
 	style:left="{pos.x}px"
 	style:top="{pos.y}px"
@@ -45,8 +44,7 @@
 		{#if drawing.track}
 			<figure class="piece__plaque" aria-hidden="true">
 				<img
-					class="piece__hmv"
-					class:piece__hmv--singing={isNear}
+					class={['piece__hmv', isNear && 'piece__hmv--singing']}
 					style:--hmv-width="{HMV_PLAQUE.cssWidth}px"
 					src={asset(HMV_PLAQUE.src)}
 					alt=""
