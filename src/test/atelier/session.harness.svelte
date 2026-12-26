@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { createAtelierSession, type AtelierSession } from '$lib/atelier/atelier-session.svelte';
-	import type { Drawing } from '$lib/content';
+	import { createAtelierSession, type AtelierSession } from '#lib/atelier/atelier-session.svelte.ts';
+	import type { Drawing } from '#lib/content.ts';
 
 	let {
 		drawings,

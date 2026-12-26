@@ -2,13 +2,13 @@
 	import { onMount } from 'svelte';
 	import { asset, resolve } from '$app/paths';
 	import { goto } from '$app/navigation';
-	import { artist, drawings, entryDrawingId } from '$lib/content';
-	import { requestDrawing, warmAllDrawingThumbs } from '$lib/drawing/prefetch.svelte';
-	import { initAudio, prepareContext } from '$lib/atelier/audio-player.svelte';
+	import { artist, drawings, entryDrawingId } from '#lib/content.ts';
+	import { requestDrawing, warmAllDrawingThumbs } from '#lib/drawing/prefetch.svelte.ts';
+	import { initAudio, prepareContext } from '#lib/atelier/audio-player.svelte.ts';
 
 	const DOOR_WIDTH = 1536;
 	const DOOR_HEIGHT = 1024;
-	const doorSketch = asset('/hall/door-ajar-sketch.webp');
+	const doorSketch = asset('hall/door-ajar-sketch.webp');
 
 	let doorImg = $state<HTMLImageElement>();
 	let thumbsQueued = false;
@@ -32,7 +32,7 @@
 		initAudio();
 		await prepareContext();
 		requestDrawing(drawings, entryDrawingId, 'thumb');
-		await goto(resolve('/atelier/'));
+		await goto(resolve('atelier/'));
 	}
 </script>
 
@@ -62,11 +62,11 @@
 		</div>
 		<a
 			class="threshold__frame"
-			href={resolve('/atelier/')}
+			href={resolve('atelier/')}
 			aria-label="Naar binnen"
 			onclick={onDoorClick}
 		></a>
-		<a class="threshold__colofon" href={resolve('/credits/')}>
+		<a class="threshold__colofon" href={resolve('credits/')}>
 			<span class="threshold__colofon-label">colofon</span>
 		</a>
 	</div>

@@ -3,6 +3,11 @@
   "private": true,
   "version": "0.0.1",
   "type": "module",
+  "imports": {
+    "#lib": "./src/lib",
+    "#lib/*": "./src/lib/*",
+    "#test/*": "./src/test/*"
+  },
   "packageManager": "pnpm@12.31.0",
   "scripts": {
     "dev": "vite dev",

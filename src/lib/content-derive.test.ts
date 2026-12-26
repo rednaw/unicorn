@@ -4,13 +4,13 @@ import {
 	DRAWING_SLOT_PADDING_X,
 	SHARP_DPR,
 	type Drawing
-} from '$lib/content-types';
+} from '#lib/content-types.ts';
 import {
 	audioDrawingsFrom,
 	audioIndexMapFrom,
 	maxSharpZoomForDrawing
 } from './content-derive';
-import { mockDrawing, mockTrack } from '$test/fixtures';
+import { mockDrawing, mockTrack } from '#test/fixtures.ts';
 
 describe('audioDrawingsFrom', () => {
 	it('returns only drawings with a track', () => {

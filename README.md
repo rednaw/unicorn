@@ -74,7 +74,7 @@ App) and opens dependency PRs. Setup: [`docs/dependency-updates.md`](docs/depend
 ### Test layout
 
 - **`src/**/*.test.ts`** — unit tests co-located with the module they cover.
-- **`src/test/`** — everything that is not a test file but exists only for tests: setup, fixtures, mocks, harnesses, shared helpers. Import via the **`$test/`** alias (e.g. `$test/fixtures`, `$test/atelier/session.harness.svelte`). Production code under `src/lib/` must not import from `$test/`.
+- **`src/test/`** — everything that is not a test file but exists only for tests: setup, fixtures, mocks, harnesses, shared helpers. Import via the **`#test/`** subpath import (e.g. `#test/fixtures.ts`, `#test/atelier/session.harness.svelte`). Production code under `src/lib/` must not import from `#test/`.
 
 ## Content & assets
 
@@ -155,7 +155,7 @@ src/
       backgrounds.css, backgrounds/themes/*.css
       visible-drawings.ts   # viewport hit-test + coverage-based prefetch intents
       Canvas.svelte, DrawingPiece.svelte, DrawingImg.svelte, …
-  test/                     # test-only helpers (fixtures, mocks, harnesses); $test/ alias
+  test/                     # test-only helpers (fixtures, mocks, harnesses); #test/ subpath import
     setup.ts, fixtures.ts, mock-audio.ts, raf.ts
     atelier/session.harness.svelte
 scripts/

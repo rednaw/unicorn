@@ -1,5 +1,5 @@
-import type { Drawing } from '$lib/content';
-import { prefetchVisibleInView, requestDrawing } from '$lib/drawing/prefetch.svelte';
+import type { Drawing } from '#lib/content.ts';
+import { prefetchVisibleInView, requestDrawing } from '#lib/drawing/prefetch.svelte.ts';
 import { observeBrowserChromeInsets } from './browser-chrome-insets';
 import { ATELIER_AUDIO, ATELIER_PREFETCH } from './constants';
 import { createAtelierGestures } from './gestures.svelte';

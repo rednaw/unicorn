@@ -1,4 +1,4 @@
-import type { Drawing } from '$lib/content';
+import type { Drawing } from '#lib/content.ts';
 import { ATELIER_GESTURES, ATELIER_ZOOM } from './constants';
 import { drawingAtCanvasPoint } from './drawing-geometry';
 import { suppressNextPieceButtonClick } from './piece-activation';

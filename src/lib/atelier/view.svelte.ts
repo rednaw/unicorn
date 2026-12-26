@@ -1,5 +1,5 @@
-import type { Drawing } from '$lib/content';
-import { maxSharpZoomForDrawing } from '$lib/content-derive';
+import type { Drawing } from '#lib/content.ts';
+import { maxSharpZoomForDrawing } from '#lib/content-derive.ts';
 import {
 	computeAtelierCanvas,
 	layoutPos,

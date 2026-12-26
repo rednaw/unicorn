@@ -1,14 +1,18 @@
 import { asset } from '$app/paths';
+import type { AssetPath } from '$app/types';
 import { audioDrawingsFrom, audioIndexMapFrom } from './content-derive';
 import type { Drawing } from './content-types';
 export type { Atelier, Drawing, DrawingTrack, DrawingWithTrack } from './content-types';
 export { DEFAULT_DRAWING_WIDTH, DRAWING_SLOT_PADDING_X } from './content-types';
 
-const drawingPaths = (file: string) => {
-	const baseName = file.replace(/\.[^.]+$/, '');
+type DrawingFile =
+	Extract<AssetPath, `drawings/${string}.jpg`> extends `drawings/${infer F}` ? F : never;
+
+const drawingPaths = (file: DrawingFile) => {
+	const src = asset(`drawings/${file}`);
 	return {
-		src: asset(`/drawings/${file}`),
-		thumb: asset(`/drawings/${baseName}-thumb.webp`)
+		src,
+		thumb: src.replace(/\.[^.]+$/, '-thumb.webp')
 	};
 };
 
@@ -31,7 +35,7 @@ const atelier = {
 				id: 'chopin-ballade-4',
 				title: 'Ballade nr. 4 in f klein, op. 52',
 				composer: 'Frédéric Chopin',
-				src: asset('/audio/chopin-ballade-opus-52-no-4.m4a')
+				src: asset('audio/chopin-ballade-opus-52-no-4.m4a')
 			}
 		},
 		{
@@ -50,7 +54,7 @@ const atelier = {
 				id: 'beethoven-rondo-op51-1',
 				title: 'Rondo in C majeur, op. 51 nr. 1',
 				composer: 'Ludwig von Beethoven',
-				src: asset('/audio/beethoven-rondo-in-c-majeur-opus-51-no-1.m4a')
+				src: asset('audio/beethoven-rondo-in-c-majeur-opus-51-no-1.m4a')
 			}
 		},
 		{
@@ -69,7 +73,7 @@ const atelier = {
 				id: 'brahms-ballade-op118-3',
 				title: 'Ballade in g klein, op. 118 nr. 3',
 				composer: 'Johannes Brahms',
-				src: asset('/audio/brahms-ballade-opus-118-no-3-in-g-minor.m4a')
+				src: asset('audio/brahms-ballade-opus-118-no-3-in-g-minor.m4a')
 			}
 		},
 		{
@@ -88,7 +92,7 @@ const atelier = {
 				id: 'chopin-mazurka-op50-2',
 				title: 'Mazurka in As, op. 50 nr. 2',
 				composer: 'Frédéric Chopin',
-				src: asset('/audio/chopin-mazurka-opus-50-no-2.m4a')
+				src: asset('audio/chopin-mazurka-opus-50-no-2.m4a')
 			}
 		},
 		{
@@ -107,7 +111,7 @@ const atelier = {
 				id: 'brahms-intermezzo-op118-2',
 				title: 'Intermezzo in A majeur, op. 118 nr. 2',
 				composer: 'Johannes Brahms',
-				src: asset('/audio/brahms-intermezzo-opus-118-no-2-in-a-major.m4a')
+				src: asset('audio/brahms-intermezzo-opus-118-no-2-in-a-major.m4a')
 			}
 		},
 		{
@@ -139,7 +143,7 @@ const atelier = {
 				id: 'mozart-sonata-k280-adagio',
 				title: 'Pianosonate nr. 2 in F, KV 280: Adagio',
 				composer: 'Wolfgang Amadeus Mozart',
-				src: asset('/audio/mozart-piano-sonata-no-2-k280-adagio.m4a')
+				src: asset('audio/mozart-piano-sonata-no-2-k280-adagio.m4a')
 			}
 		},
 		{
@@ -197,7 +201,7 @@ const atelier = {
 				id: 'beethoven-rondo-op51-no-1',
 				title: 'Rondo in C majeur, op. 51 nr. 1: 2nd movement and coda',
 				composer: 'Ludwig von Beethoven',
-				src: asset('/audio/beethoven-rondo-in-c-majeur-opus-51-no-1-2nd-movement-and-coda.m4a')
+				src: asset('audio/beethoven-rondo-in-c-majeur-opus-51-no-1-2nd-movement-and-coda.m4a')
 			}
 		},
 		{

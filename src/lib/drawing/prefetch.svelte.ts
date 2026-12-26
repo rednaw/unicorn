@@ -1,8 +1,8 @@
-import { prefetchIntentsForView } from '$lib/atelier/visible-drawings';
-import { ATELIER_PREFETCH } from '$lib/atelier/constants';
-import type { AtelierLayoutMode } from '$lib/atelier/atelier-layout';
-import type { ViewTransform, ViewportRect } from '$lib/atelier/view-math';
-import type { Drawing } from '$lib/content';
+import { prefetchIntentsForView } from '#lib/atelier/visible-drawings.ts';
+import { ATELIER_PREFETCH } from '#lib/atelier/constants.ts';
+import type { AtelierLayoutMode } from '#lib/atelier/atelier-layout.ts';
+import type { ViewTransform, ViewportRect } from '#lib/atelier/view-math.ts';
+import type { Drawing } from '#lib/content.ts';
 
 export type PrefetchIntent = 'thumb' | 'full';
 

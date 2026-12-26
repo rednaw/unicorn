@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { asset } from '$app/paths';
-	import type { Drawing } from '$lib/content';
-	import { DEFAULT_DRAWING_WIDTH } from '$lib/content';
+	import type { Drawing } from '#lib/content.ts';
+	import { DEFAULT_DRAWING_WIDTH } from '#lib/content.ts';
 	import { HMV_PLAQUE } from './hmv-plaque';
 	import DrawingImg from './DrawingImg.svelte';
 	import { shouldSuppressPieceButtonClick } from './piece-activation';

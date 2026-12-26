@@ -1,6 +1,6 @@
 <script lang="ts">
-	import BackLink from '$lib/atelier/BackLink.svelte';
-	import { artist, drawings } from '$lib/content';
+	import BackLink from '#lib/atelier/BackLink.svelte';
+	import { artist, drawings } from '#lib/content.ts';
 </script>
 
 <svelte:head>

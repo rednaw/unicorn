@@ -1,4 +1,4 @@
-import { drawings, type Drawing } from '$lib/content';
+import { drawings, type Drawing } from '#lib/content.ts';
 import { LEATHER_PAD_INSET, rotatedPieceBounds } from './drawing-geometry';
 import type { ViewportRect } from './view-math';
 

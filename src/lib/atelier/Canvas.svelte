@@ -1,7 +1,7 @@
 <script lang="ts">
 	import type { AtelierGestures } from './gestures.svelte';
 	import type { AtelierView } from './view.svelte';
-	import type { Drawing } from '$lib/content';
+	import type { Drawing } from '#lib/content.ts';
 	import DrawingPiece from './DrawingPiece.svelte';
 
 	let {

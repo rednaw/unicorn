@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { flushMicrotasks } from '$test/mock-audio';
-import { mockDrawing } from '$test/fixtures';
+import { flushMicrotasks } from '#test/mock-audio.ts';
+import { mockDrawing } from '#test/fixtures.ts';
 import {
 	fullReadyIds,
 	prefetchVisibleInView,
@@ -8,8 +8,8 @@ import {
 	resetPrefetchForTests,
 	warmAllDrawingThumbs
 } from './prefetch.svelte';
-import { drawingListenPoint } from '$lib/atelier/drawing-geometry';
-import { centreOnCanvas } from '$lib/atelier/view-math';
+import { drawingListenPoint } from '#lib/atelier/drawing-geometry.ts';
+import { centreOnCanvas } from '#lib/atelier/view-math.ts';
 
 type MockImage = {
 	src: string;

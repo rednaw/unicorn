@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { audioMocks } from '$test/setup';
-import { flushMicrotasks } from '$test/mock-audio';
+import { audioMocks } from '#test/setup.ts';
+import { flushMicrotasks } from '#test/mock-audio.ts';
 import { ATELIER_AUDIO } from './constants';
 import {
 	initAudio,

@@ -2,18 +2,18 @@
 	import { onMount, tick } from 'svelte';
 	import { resolve } from '$app/paths';
 	import { goto } from '$app/navigation';
-	import { drawings, artist } from '$lib/content';
-	import '$lib/atelier/backgrounds.css';
-	import BackLink from '$lib/atelier/BackLink.svelte';
-	import ThemePicker from '$lib/atelier/ThemePicker.svelte';
-	import { atelierTheme, hydrateAtelierTheme } from '$lib/atelier/atelier-theme.svelte';
-	import NearCue from '$lib/atelier/NearCue.svelte';
-	import Canvas from '$lib/atelier/Canvas.svelte';
-	import { createAtelierSession } from '$lib/atelier/atelier-session.svelte';
+	import { drawings, artist } from '#lib/content.ts';
+	import '#lib/atelier/backgrounds.css';
+	import BackLink from '#lib/atelier/BackLink.svelte';
+	import ThemePicker from '#lib/atelier/ThemePicker.svelte';
+	import { atelierTheme, hydrateAtelierTheme } from '#lib/atelier/atelier-theme.svelte.ts';
+	import NearCue from '#lib/atelier/NearCue.svelte';
+	import Canvas from '#lib/atelier/Canvas.svelte';
+	import { createAtelierSession } from '#lib/atelier/atelier-session.svelte.ts';
 
 	const session = createAtelierSession({
 		drawings,
-		onNavigateHome: () => void goto(resolve('/'))
+		onNavigateHome: () => void goto(resolve('/(site)'))
 	});
 
 	let atelierEl = $state<HTMLDivElement>();

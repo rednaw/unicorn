@@ -1,4 +1,4 @@
-import type { Drawing, DrawingTrack } from '$lib/content-types';
+import type { Drawing, DrawingTrack } from '#lib/content-types.ts';
 
 export function mockTrack(overrides: Partial<DrawingTrack> & { id: string }): DrawingTrack {
 	return {
