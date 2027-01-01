@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       '@fontsource/cormorant-garamond':
-        specifier: ^6.0.0
-        version: 6.0.0
+        specifier: ^6.0.2
+        version: 6.0.2
     devDependencies:
       '@sveltejs/adapter-static':
         specifier: ^4.0.2
@@ -258,8 +258,8 @@ packages:
   '@emnapi/runtime@1.11.3':
     resolution: {integrity: sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA==}
 
-  '@fontsource/cormorant-garamond@6.0.0':
-    resolution: {integrity: sha512-QP43gztMWdw9m3bNlbarp7CtWWlxvouDrgbllJzhAJcdYcOPLmouwfDQqMuB9barHXmXBXWvXedTz1dKzoviqQ==}
+  '@fontsource/cormorant-garamond@6.0.2':
+    resolution: {integrity: sha512-z+hNc03PJWWP/XQq663NWtdOQn+toDbSsCsDbblaT4DojPBrMduYjX8JGeeMcswbmuuYrlFlllAYIufMKeo1cQ==}
 
   '@img/colour@1.1.0':
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
@@ -1185,7 +1185,7 @@ snapshots:
       tslib: 2.8.1
     optional: true
 
-  '@fontsource/cormorant-garamond@6.0.0': {}
+  '@fontsource/cormorant-garamond@6.0.2': {}
 
   '@img/colour@1.1.0': {}
 
